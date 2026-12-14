@@ -42,16 +42,16 @@ abc="rifan"
 print(abc.startswith("r"))
 
 
-# def printnumbers(values):
-#     if values==10:
-#         return 
+def printnumbers(values):
+    if values==10:
+        return 
     
-#     print(values)
-#     printnumbers(values+1)
+    print(values)
+    printnumbers(values+1)
 
 
 
-# printnumbers(1)
+printnumbers(1)
 
 
 def numbers():
